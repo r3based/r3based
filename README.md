@@ -3,6 +3,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/last-commit/r3based/r3based" />
+  <img src="https://img.shields.io/badge/SadServers-Intermediate-2962FF?style=flat-square&labelColor=FFC400&logo=ansible&logoColor=1A237E&logoSize=auto" />
   <img src="https://img.shields.io/github/languages/top/r3based/r3based" />
 </p>
 
